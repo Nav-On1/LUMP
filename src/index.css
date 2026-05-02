@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+  /* PRIMARY BUTTON */
+  .btn-primary {
+    @apply bg-accent text-black px-6 py-3 rounded-xl font-medium shadow-soft transition;
+  }
+  .btn-primary:hover {
+    @apply bg-accent-strong shadow-hover;
+  }
+
+  /* SECONDARY BUTTON */
+  .btn-secondary {
+    @apply border border-surface-border text-text-secondary px-6 py-3 rounded-xl transition;
+  }
+  .btn-secondary:hover {
+    @apply bg-surface-muted;
+  }
+
+  /* CARD */
+  .card {
+    @apply bg-white border border-surface-border rounded-2xl p-6 transition shadow-card;
+  }
+  .card:hover {
+    @apply shadow-hover;
+    transform: translateY(-4px);
+  }
+
+  /* TEXT STYLES */
+  .text-primary {
+    @apply text-text-primary;
+  }
+  .text-muted {
+    @apply text-text-muted;
+  }
+
+  /* SECTION */
+  .section {
+    @apply max-w-7xl mx-auto px-6 py-20;
+  }
+
+}

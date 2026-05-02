@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  font-family: Arial;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 300px;
+}
+
+.company-card {
+  margin-top: 30px;
+  padding: 20px;
+  width: 500px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.links button {
+  margin-right: 10px;
+}
+
+.jobs {
+  margin-top: 30px;
+  width: 500px;
+}
+
+.job-card {
+  border: 1px solid #eee;
+  padding: 10px;
+  margin-top: 10px;
+}.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  font-family: Arial;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 300px;
+}
+
+.company-card {
+  margin-top: 30px;
+  padding: 20px;
+  width: 500px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.links button {
+  margin-right: 10px;
+}
+
+.jobs {
+  margin-top: 30px;
+  width: 500px;
+}
+
+.job-card {
+  border: 1px solid #eee;
+  padding: 10px;
+  margin-top: 10px;
+}
